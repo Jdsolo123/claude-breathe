@@ -1,0 +1,1 @@
+{ "name": "breathe", "version": "0.1.0", "description": "Breathe button beside the message box: box breathing, 4 cycles of 4-4-4-4", "types": "./types/index.d.ts" }
